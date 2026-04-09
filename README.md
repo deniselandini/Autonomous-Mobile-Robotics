@@ -4,10 +4,9 @@
 </p>
 
 Final project for the course of Autonomous and Mobile Robotics 2021/2022.
-
->Student: Alessandro Lambertini Mat: `1938390`;
->
 >Student: Denise Landini Mat: `1938388`;
+>
+>Student: Alessandro Lambertini Mat: `1938390`;
 >
 >Student: Gianluca Lofrumento Mat: `1956579`;
 
